@@ -1,0 +1,36 @@
+{
+  "name": "scrapeless-claude-code",
+  "description": "Give Claude Code live web access with the Scrapeless MCP server — 21 tools for search, scraping, screenshots, and cloud browser automation from one config file.",
+  "homepage": "https://www.scrapeless.com/en/integration/scrapeless-with-claude",
+  "topics": [
+    "claude-code",
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "ai-agent",
+    "web-scraping",
+    "claude",
+    "scrapeless"
+  ],
+  "license": "MIT",
+  "related_product": "scraping-browser",
+  "use_case": "Live web access for Claude Code: research, SERP collection, scraper development, and browser automation",
+  "target_keywords": [
+    "claude code mcp",
+    "claude code web scraping",
+    "mcp server scraping",
+    "claude web access",
+    "claude code browser automation"
+  ],
+  "blog_links": [
+    "https://www.scrapeless.com/en/blog/scrapeless-mcp-server-on-claude",
+    "https://www.scrapeless.com/en/blog/claude-web-scraping-scrapeless",
+    "https://www.scrapeless.com/en/blog/web-scraping-with-claude-ai"
+  ],
+  "verified": {
+    "date": "2026-08-11",
+    "surface": "scrapeless-mcp-server npm 0.4.9 over stdio MCP (protocol 2024-11-05)",
+    "evidence": "21 tools listed and committed to results/tools.json; scrape_markdown on example.com returned 184 characters",
+    "notes": "Server requires SCRAPELESS_KEY — with only SCRAPELESS_API_KEY set it starts and never responds (silent hang, confirmed by isolated env tests). serverInfo reports 0.2.0 while the package publishes 0.4.9."
+  }
+}
